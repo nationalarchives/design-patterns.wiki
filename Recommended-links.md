@@ -1,7 +1,10 @@
-*Component name:* Recommended links
-Component family: #recommended-links
-Date updated: #2019-02-18
-Screenshot: (to be added... have one on mobile and one on desktop)
+- *Component name:* Recommended links
+- *Component family:* Search ui
+- *Date updated:* 2019-02-18
+- Screenshot: 
+  - Desktop:
+
+
 Where it lives: #search-results-page (tag more as necessary for different components?)
 
 Functionality requirements/business rules:
