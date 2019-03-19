@@ -2,9 +2,9 @@
 - *Component family:* Search ui
 - *Date updated:* 2019-02-18
 - Screenshot: 
-  - Desktop:
+  - Desktop:  
 ![Recommended links on desktop](https://raw.githubusercontent.com/nationalarchives/design-patterns/master/wiki-images/recommended-links-discovery-desktop.png)
-  - Mobile
+  - Mobile  
 ![Recommended links on mobile](https://raw.githubusercontent.com/nationalarchives/design-patterns/master/wiki-images/recommended-links-discovery-mobile.png)
 
 Where it lives: #search-results-page 
